@@ -5,7 +5,7 @@ def greet_users(names):
 
 
 # Sample data
-users = ["Alice", "jenny", "Charlie"]
+users = ["Alice", "Jon", "Charlie"]
 
 # Run the function
 if __name__ == "__main__":
