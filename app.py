@@ -10,3 +10,4 @@ users = ["Alice", "sneha", "Charlie"]
 # Run the function
 if __name__ == "__main__":
   greet_users(users)
+  werefg
